@@ -1,68 +1,71 @@
-<img src="assets/portfolio/hero.png" width="100%" alt="Velat Aydemir — Software Developer & Technology Entrepreneur, AltF4 Technology & Software">
+<img src="assets/altf4-soft/kapak.png" alt="Velat Aydemir — AltF4 Soft kurucusu, yazılım geliştiricisi ve teknoloji girişimcisi" width="100%">
 
-<p>
-  <a href="https://altf4teknoloji.com"><strong>AltF4 website</strong> ↗</a>
+<p align="left">
+  <a href="https://altf4teknoloji.com"><strong>AltF4 Soft</strong> ↗</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/velataydemir/"><strong>LinkedIn</strong> ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Velataydemir?tab=repositories"><strong>Repositories</strong> ↗</a>
+  <a href="https://github.com/Velataydemir?tab=repositories"><strong>GitHub depolarım</strong> ↗</a>
 </p>
 
-I build software around real business needs, connecting product strategy, design, engineering and production infrastructure. I'm the founder of **AltF4 Technology & Software** and a Computer Programming student at Kırklareli University, Pınarhisar Vocational School.
+## Hakkımda
 
-## Selected work
+AltF4 Soft'un kurucusu olarak, işletmelerin ve kullanıcıların günlük ihtiyaçlarına yönelik dijital ürünler geliştiriyorum. Kırklareli Üniversitesi Pınarhisar Meslek Yüksekokulu'nda Bilgisayar Programcılığı okuyorum. Ürün tasarımından yazılım mimarisine, geliştirmeden sunucu altyapısına kadar sürecin farklı aşamalarıyla ilgileniyorum.
 
-<img src="assets/portfolio/products.png" width="100%" alt="Planliyo — appointment software; AdisyonPOS — restaurant technology; DijiEkosistem — connected digital products. Conceptual artwork.">
+## Ürün portföyü
 
-**Planliyo** — Appointment scheduling and service business operations.
+### Dijital çözümler
 
-**AdisyonPOS** — Restaurant order management, billing and operational software.
+<img src="assets/altf4-soft/dijital-urunler.png" alt="Dijitag: Dijital kimlik ve NFC; DijiAraç: Dijital araç bilgi sistemi; DijiQr: QR kod yönetimi" width="100%">
 
-**DijiEkosistem** — A family of connected digital products: DijiTag, DijiAraç, DijiLink, DijiQR, DijiPlan, DijiEvents and DijiPet.
+- **Dijitag:** NFC ve QR teknolojileriyle dijital kimlik ve iletişim bilgisi paylaşımı.
+- **DijiAraç:** Araçlara yönelik NFC ve QR tabanlı bilgi erişimi.
+- **DijiQr:** QR kod oluşturma ve yönetimi.
 
-### Exploring next
+### İşletme çözümleri
 
-**Business OS** — Planned modular business operations platform.
+<img src="assets/altf4-soft/is-urunleri.png" alt="Planliyo: Randevu ve iş yönetimi; AdisyonPos: Restoran ve adisyon yönetimi" width="100%">
 
-**Alya AI** — Personal AI assistant concept centered on local AI and controlled automation.
+- **Planliyo:** Hizmet sektörüne yönelik randevu ve iş süreçleri yönetimi.
+- **AdisyonPos:** Restoranlar için sipariş, adisyon ve operasyon yönetimi.
 
-<sub>These are product initiatives and concepts, not a list of launched products. Artwork is illustrative.</sub>
+## Teknoloji ve mühendislik
 
-## Engineering
-
-<p>
-  <img src="https://cdn.simpleicons.org/laravel/FF2D20" width="32" height="32" alt="Laravel" title="Laravel">
+<p align="left">
+  <img src="https://cdn.simpleicons.org/laravel/FF2D20" width="28" height="28" alt="Laravel" title="Laravel">
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/php/8892BF" width="32" height="32" alt="PHP" title="PHP">
+  <img src="https://cdn.simpleicons.org/php/8892BF" width="28" height="28" alt="PHP" title="PHP">
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="https://cdn.simpleicons.org/javascript/E5BA28" width="28" height="28" alt="JavaScript" title="JavaScript">
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/flutter/45B5F1" width="32" height="32" alt="Flutter" title="Flutter">
+  <img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS">
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="32" height="32" alt="MySQL" title="MySQL">
+  <img src="https://cdn.simpleicons.org/flutter/45B5F1" width="28" height="28" alt="Flutter" title="Flutter">
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/docker/2496ED" width="32" height="32" alt="Docker" title="Docker">
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="28" height="28" alt="MySQL" title="MySQL">
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/F05032" width="32" height="32" alt="Git" title="Git">
+  <img src="https://cdn.simpleicons.org/docker/2496ED" width="28" height="28" alt="Docker" title="Docker">
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/figma/A259FF" width="32" height="32" alt="Figma" title="Figma">
+  <img src="https://cdn.simpleicons.org/git/F05032" width="28" height="28" alt="Git" title="Git">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/figma/A259FF" width="28" height="28" alt="Figma" title="Figma">
 </p>
 
-**Application development**  
-PHP, Laravel, HTML, CSS, JavaScript, Tailwind CSS, REST APIs, Flutter, Dart, C#
+**Web ve uygulama geliştirme**  
+PHP, Laravel, HTML, CSS, JavaScript, Tailwind CSS, REST API, Flutter, Dart, C#
 
-**Data & infrastructure**  
-MySQL, MariaDB, SQL, Linux, Ubuntu, Docker, Docker Swarm, Dokploy, Nginx, Apache, Cloudflare, DirectAdmin, SSH, Git, GitHub
+**Veri tabanı ve sunucu altyapısı**  
+MySQL, MariaDB, SQL, Linux, Ubuntu, Docker, Docker Swarm, Dokploy, Nginx, Apache, Cloudflare, DirectAdmin, SSH, Git ve GitHub
 
-**Design & intelligence**  
-Figma, Ollama, n8n, local LLMs, prompt engineering
+**Tasarım ve yapay zekâ**  
+Figma, Ollama, n8n, yerel dil modelleri ve istem mühendisliği
 
-## GitHub activity
+## GitHub etkinliği
 
 <!-- ACTIVITY_START -->
-<sub>Public contribution history appears in the GitHub profile contribution graph.</sub>
+<sub>Herkese açık katkılarımı profilimdeki GitHub katkı grafiğinden inceleyebilirsiniz.</sub>
 <!-- ACTIVITY_END -->
 
 ---
 
-**AltF4 Technology & Software** · Building products with purpose.
+**AltF4 Soft** · Geleceği kodluyoruz.
