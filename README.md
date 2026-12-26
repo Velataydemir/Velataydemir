@@ -1,7 +1,7 @@
 <img src="assets/altf4-soft/kapak.png" alt="Velat Aydemir — AltF4 Soft kurucusu, yazılım geliştiricisi ve teknoloji girişimcisi" width="100%">
 
 <p align="left">
-  <a href="https://altf4teknoloji.com"><strong>AltF4 Soft</strong> ↗</a>
+  <a href="https://altf4soft.com"><strong>AltF4 Soft</strong> ↗</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/velataydemir/"><strong>LinkedIn</strong> ↗</a>
   &nbsp;·&nbsp;
@@ -176,7 +176,7 @@ Hedefim; teknolojik bilgimi girişimcilikle birleştirerek uzun vadeli değere s
 
 Yazılım geliştirme, ürün fikirleri, teknoloji ve iş birliği konularında iletişim kurmak için aşağıdaki kanalları kullanabilirsiniz.
 
-- **Kurumsal web sitesi:** [AltF4 Soft](https://altf4teknoloji.com)
+- **Kurumsal web sitesi:** [AltF4 Soft](https://altf4soft.com)
 - **Profesyonel profil:** [LinkedIn](https://www.linkedin.com/in/velataydemir/)
 - **Geliştirici profili:** [GitHub](https://github.com/Velataydemir)
 
