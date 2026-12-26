@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="400" viewBox="0 0 1440 400">
+<title>Selected product initiatives — Planliyo, AdisyonPOS, DijiEkosistem</title>
+<defs>
+<linearGradient id="panel" x2="0.9" y2="1"><stop stop-color="#1b1b20"/><stop offset="1" stop-color="#0c0c0e"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#731d28" stop-opacity=".64"/><stop offset="1" stop-color="#1b0b0d" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x2="1" y2="1"><stop stop-color="#f3f3f4"/><stop offset=".42" stop-color="#858591"/><stop offset="1" stop-color="#333238"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+</defs>
+<g font-family="Inter, sans-serif">
+<!-- PLANLIYO -->
+<g>
+<rect x="0.8" y=".8" width="466.4" height="398.4" rx="18" fill="url(#panel)" stroke="#404046" stroke-width="1.6"/>
+<rect x="2" y="2" width="464" height="252" rx="17" fill="url(#grid)"/>
+<ellipse cx="234" cy="136" rx="190" ry="130" fill="url(#glow)"/>
+<g transform="translate(127 55)">
+<rect x="22" y="18" width="199" height="164" rx="16" fill="#101013" stroke="#575760" stroke-width="2"/>
+<rect x="0" y="0" width="199" height="164" rx="16" fill="#19191e" stroke="#a5a4ad" stroke-width="2"/>
+<path d="M0 43H199" stroke="#565660" stroke-width="2"/>
+<path d="M43 0V27M156 0V27" stroke="url(#metal)" stroke-width="7" stroke-linecap="round"/>
+<g fill="#42424c"><rect x="24" y="64" width="30" height="23" rx="4"/><rect x="65" y="64" width="30" height="23" rx="4"/><rect x="106" y="64" width="30" height="23" rx="4"/><rect x="147" y="64" width="30" height="23" rx="4"/><rect x="24" y="99" width="30" height="23" rx="4"/><rect x="106" y="99" width="30" height="23" rx="4"/><rect x="147" y="99" width="30" height="23" rx="4"/></g>
+<rect x="65" y="99" width="30" height="23" rx="4" fill="#f63e49"/><path d="m73 110 6 6 9-12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M34 255H434" stroke="#3b3a40"/>
+<text x="34" y="286" fill="#f45b64" font-size="16" font-weight="700" letter-spacing="1.6">APPOINTMENT SOFTWARE</text>
+<text x="32" y="343" fill="#f5f5f5" font-size="43" font-weight="700" letter-spacing="-1.8">Planliyo</text>
+<text x="34" y="373" fill="#b8b8c0" font-size="20">Scheduling &amp; service operations</text>
+</g>
+<!-- ADISYONPOS -->
+<g transform="translate(486)">
+<rect x=".8" y=".8" width="466.4" height="398.4" rx="18" fill="url(#panel)" stroke="#404046" stroke-width="1.6"/>
+<rect x="2" y="2" width="464" height="252" rx="17" fill="url(#grid)"/>
+<ellipse cx="234" cy="136" rx="190" ry="130" fill="url(#glow)"/>
+<g transform="translate(98 51)">
+<rect x="0" y="26" width="220" height="152" rx="15" fill="#18181d" stroke="#a5a4ad" stroke-width="2"/>
+<rect x="15" y="42" width="190" height="121" rx="9" fill="#0e0e11" stroke="#565660"/>
+<g fill="#393941"><rect x="30" y="58" width="48" height="40" rx="5"/><rect x="85" y="58" width="48" height="40" rx="5"/><rect x="30" y="106" width="48" height="40" rx="5"/><rect x="85" y="106" width="48" height="40" rx="5"/></g>
+<rect x="140" y="58" width="50" height="88" rx="5" fill="#28282e"/>
+<path d="M65 179H155L169 194H51Z" fill="url(#metal)"/>
+<path d="M171 3H263V145L251 137 240 145 228 137 217 145 205 137 194 145 182 137 171 145Z" fill="#dedee2" stroke="#f4f4f5" stroke-width="1.5"/>
+<path d="M187 25H247M187 48H239M187 65H235M187 82H244" stroke="#71717b" stroke-width="4" stroke-linecap="round"/>
+<path d="M187 111H247" stroke="#e12739" stroke-width="7" stroke-linecap="round"/>
+</g>
+<path d="M34 255H434" stroke="#3b3a40"/>
+<text x="34" y="286" fill="#f45b64" font-size="16" font-weight="700" letter-spacing="1.6">RESTAURANT TECHNOLOGY</text>
+<text x="32" y="343" fill="#f5f5f5" font-size="43" font-weight="700" letter-spacing="-1.8">AdisyonPOS</text>
+<text x="34" y="373" fill="#b8b8c0" font-size="20">Orders, billing &amp; operations</text>
+</g>
+<!-- DIJI -->
+<g transform="translate(972)">
+<rect x=".8" y=".8" width="466.4" height="398.4" rx="18" fill="url(#panel)" stroke="#404046" stroke-width="1.6"/>
+<rect x="2" y="2" width="464" height="252" rx="17" fill="url(#grid)"/>
+<ellipse cx="234" cy="136" rx="190" ry="130" fill="url(#glow)"/>
+<g transform="translate(234 132)">
+<circle r="95" fill="none" stroke="#595960" stroke-width="1.3"/>
+<circle r="71" fill="none" stroke="#797980" stroke-width="1.3" stroke-dasharray="4 7"/>
+<g stroke="#a2a2ac" stroke-width="1.7"><path d="M0 0L0-95M0 0L87-38M0 0L74 60M0 0L-18 93M0 0L-92 24M0 0L-65-69"/></g>
+<g fill="#212127" stroke="#b9b9c0" stroke-width="2"><circle cx="0" cy="-95" r="14"/><circle cx="87" cy="-38" r="14"/><circle cx="74" cy="60" r="14"/><circle cx="-18" cy="93" r="14"/><circle cx="-92" cy="24" r="14"/><circle cx="-65" cy="-69" r="14"/></g>
+<circle r="42" fill="#2a151a" stroke="#f4535f" stroke-width="2.8"/>
+<path d="M-16-16H-4V-4H-16ZM4-16H16V-4H4ZM-16 4H-4V16H-16Z" fill="none" stroke="#f5f5f5" stroke-width="3.5"/>
+<path d="M4 4H16V16H4Z" fill="#f4535f"/>
+</g>
+<path d="M34 255H434" stroke="#3b3a40"/>
+<text x="34" y="286" fill="#f45b64" font-size="16" font-weight="700" letter-spacing="1.6">CONNECTED PRODUCTS</text>
+<text x="32" y="343" fill="#f5f5f5" font-size="43" font-weight="700" letter-spacing="-1.8">DijiEkosistem</text>
+<text x="34" y="373" fill="#b8b8c0" font-size="20">Digital identity • QR • NFC</text>
+</g></g></svg>
