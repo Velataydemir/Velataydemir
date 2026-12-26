@@ -1,288 +1,68 @@
+<img src="assets/portfolio/hero.png" width="100%" alt="Velat Aydemir — Software Developer & Technology Entrepreneur, AltF4 Technology & Software">
 
-<!-- HEADER -->
-<div align="center">
+<p>
+  <a href="https://altf4teknoloji.com"><strong>AltF4 website</strong> ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/velataydemir/"><strong>LinkedIn</strong> ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Velataydemir?tab=repositories"><strong>Repositories</strong> ↗</a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,65:171717,100:9F1239&height=200&text=Velat%20Aydemir&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Software%20Developer%20%7C%20Founder%20of%20AltF4&descSize=18&descAlignY=65&animation=fadeIn" />
+I build software around real business needs, connecting product strategy, design, engineering and production infrastructure. I'm the founder of **AltF4 Technology & Software** and a Computer Programming student at Kırklareli University, Pınarhisar Vocational School.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1200&color=EF4444&center=true&vCenter=true&width=680&lines=Software+Developer;Technology+Entrepreneur;Building+Scalable+Digital+Products;AltF4+-+Coding+the+Future" />
+## Selected work
 
-<br>
+<img src="assets/portfolio/products.png" width="100%" alt="Planliyo — appointment software; AdisyonPOS — restaurant technology; DijiEkosistem — connected digital products. Conceptual artwork.">
 
-<a href="https://altf4teknoloji.com">
-  <img src="https://img.shields.io/badge/ALTF4-Technology%20%26%20Software-B91C1C?style=for-the-badge" />
-</a>
-<a href="https://www.linkedin.com/in/velataydemir/">
-  <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/velataydemir7/">
-  <img src="https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+**Planliyo** — Appointment scheduling and service business operations.
 
-</div>
+**AdisyonPOS** — Restaurant order management, billing and operational software.
 
----
+**DijiEkosistem** — A family of connected digital products: DijiTag, DijiAraç, DijiLink, DijiQR, DijiPlan, DijiEvents and DijiPet.
 
-## About me
+### Exploring next
 
-I'm a **Software Developer**, **Technology Entrepreneur** and the founder of **AltF4 Technology & Software**, focused on building digital products that solve real-world business challenges.
+**Business OS** — Planned modular business operations platform.
 
-My work spans software engineering, product development, system architecture, infrastructure and artificial intelligence.
+**Alya AI** — Personal AI assistant concept centered on local AI and controlled automation.
 
-<table>
-<tr>
-<td width="50%">
+<sub>These are product initiatives and concepts, not a list of launched products. Artwork is illustrative.</sub>
 
-**Professional Focus**
+## Engineering
 
-- Full-stack development
-- Mobile applications
-- SaaS platforms
-- System architecture
-- Digital transformation
+<p>
+  <img src="https://cdn.simpleicons.org/laravel/FF2D20" width="32" height="32" alt="Laravel" title="Laravel">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/php/8892BF" width="32" height="32" alt="PHP" title="PHP">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/flutter/45B5F1" width="32" height="32" alt="Flutter" title="Flutter">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="32" height="32" alt="MySQL" title="MySQL">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" width="32" height="32" alt="Docker" title="Docker">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" width="32" height="32" alt="Git" title="Git">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/figma/A259FF" width="32" height="32" alt="Figma" title="Figma">
+</p>
 
-</td>
-<td width="50%">
+**Application development**  
+PHP, Laravel, HTML, CSS, JavaScript, Tailwind CSS, REST APIs, Flutter, Dart, C#
 
-**Currently Exploring**
+**Data & infrastructure**  
+MySQL, MariaDB, SQL, Linux, Ubuntu, Docker, Docker Swarm, Dokploy, Nginx, Apache, Cloudflare, DirectAdmin, SSH, Git, GitHub
 
-- Local AI models
-- Business automation
-- Containerized infrastructure
-- Scalable product ecosystems
-- DevOps practices
+**Design & intelligence**  
+Figma, Ollama, n8n, local LLMs, prompt engineering
 
-</td>
-</tr>
-</table>
-
-**Education:** Computer Programming — Kırklareli University  
-**Location:** Istanbul, Türkiye  
-**Company:** AltF4 Technology & Software
-
----
-
-## Technology Stack
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-### Backend & Web
-
-<img src="https://skillicons.dev/icons?i=php,laravel,html,css,js,tailwind&theme=dark&perline=6" />
-
-<br>
-
-PHP · Laravel · REST APIs  
-HTML · CSS · JavaScript · Tailwind
-
-</td>
-<td align="center" width="50%">
-
-### Mobile & Desktop
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,cs&theme=dark" />
-
-<br>
-
-Flutter · Dart · C#
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### Database
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-
-<img src="https://cdn.simpleicons.org/mariadb/AC8356" width="48" height="48" />
-
-<br>
-
-MySQL · MariaDB · SQL
-
-</td>
-<td align="center">
-
-### DevOps & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,cloudflare&theme=dark&perline=5" />
-
-<br>
-
-Docker Swarm · Dokploy · SSH  
-Apache · Server Management
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" />
-
-<br>
-
-Git · GitHub · Figma
-
-</td>
-<td align="center">
-
-### AI & Automation
-
-<img src="https://cdn.simpleicons.org/ollama/999999" width="48" height="48" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="48" height="48" />
-
-<br>
-
-Ollama · n8n · LLMs  
-Prompt Engineering
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## Product Portfolio
-
-<table>
-<tr>
-<td width="50%">
-
-### AltF4
-
-<img src="https://img.shields.io/badge/Technology_Company-B91C1C?style=flat-square" />
-
-Technology and software initiative focused on digital transformation, product engineering and scalable business solutions.
-
-[Official Website](https://altf4teknoloji.com)
-
-</td>
-<td width="50%">
-
-### Planliyo
-
-<img src="https://img.shields.io/badge/SaaS_Platform-27272A?style=flat-square" />
-
-Digital appointment and operations management platform designed for service businesses.
-
-**Focus:** Booking, automation and mobile management.
-
-</td>
-</tr>
-<tr>
-<td>
-
-### AdisyonPOS
-
-<img src="https://img.shields.io/badge/Business_Software-27272A?style=flat-square" />
-
-Restaurant management, ordering, billing and operational software.
-
-**Focus:** POS systems and business infrastructure.
-
-</td>
-<td>
-
-### DijiEkosistem
-
-<img src="https://img.shields.io/badge/Digital_Ecosystem-27272A?style=flat-square" />
-
-A connected family of digital products built around NFC, QR technologies and mobile experiences.
-
-**Focus:** Connected digital solutions.
-
-</td>
-</tr>
-<tr>
-<td>
-
-### Business OS
-
-<img src="https://img.shields.io/badge/Planned_Platform-27272A?style=flat-square" />
-
-A planned centralized platform for business management, CRM, financial operations and project workflows.
-
-</td>
-<td>
-
-### Alya AI
-
-<img src="https://img.shields.io/badge/AI_Concept-27272A?style=flat-square" />
-
-A personal AI assistant concept using local language models, voice interaction and controlled automation.
-
-</td>
-</tr>
-</table>
-
-> This portfolio includes projects in development and conceptual initiatives. It does not imply that every product has commercially launched.
-
----
-
-## DijiEkosistem
-
-| Product | Focus |
-| :--- | :--- |
-| **DijiTag** | NFC & QR digital identity |
-| **DijiAraç** | Digital vehicle information |
-| **DijiLink** | Personal digital profiles |
-| **DijiQR** | QR code management |
-| **DijiPlan** | Mobile planning |
-| **DijiEvents** | Event management |
-| **DijiPet** | Digital services for pet owners |
-
----
-
-## GitHub Analytics
+## GitHub activity
 
 <!-- ACTIVITY_START -->
-
-<div align="center">
-
-<picture>
-  <source 
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Velataydemir&theme=github_dark">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Velataydemir&theme=github" alt="GitHub profile analytics">
-</picture>
-
-</div>
-
+<sub>Public contribution history appears in the GitHub profile contribution graph.</sub>
 <!-- ACTIVITY_END -->
 
 ---
 
-## Connect with me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/velataydemir/">
-<img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/Velataydemir">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://altf4teknoloji.com">
-<img src="https://img.shields.io/badge/Website-B91C1C?style=for-the-badge" />
-</a>
-
-<br><br>
-
-**AltF4 — Geleceği Kodluyoruz.**
-
-<sub>Building technology. Creating products. Delivering value.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:B91C1C&height=8&section=footer" />
-
-</div>
+**AltF4 Technology & Software** · Building products with purpose.
