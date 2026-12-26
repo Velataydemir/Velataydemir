@@ -1,7 +1,7 @@
 <img src="assets/altf4-soft/kapak.png" alt="Velat Aydemir — AltF4 Soft kurucusu, yazılım geliştiricisi ve teknoloji girişimcisi" width="100%">
 
 <p align="left">
-  <a href="https://altf4teknoloji.com"><strong>AltF4 Soft</strong> ↗</a>
+  <a href="https://altf4soft.com"><strong>AltF4 Soft</strong> ↗</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/velataydemir/"><strong>LinkedIn</strong> ↗</a>
   &nbsp;·&nbsp;
@@ -10,7 +10,13 @@
 
 ## Hakkımda
 
-AltF4 Soft'un kurucusu olarak, işletmelerin ve kullanıcıların günlük ihtiyaçlarına yönelik dijital ürünler geliştiriyorum. Kırklareli Üniversitesi Pınarhisar Meslek Yüksekokulu'nda Bilgisayar Programcılığı okuyorum. Ürün tasarımından yazılım mimarisine, geliştirmeden sunucu altyapısına kadar sürecin farklı aşamalarıyla ilgileniyorum.
+Ben Velat Aydemir, yazılım geliştiricisi, teknoloji girişimcisi ve AltF4 Soft'un kurucusuyum. Kırklareli Üniversitesi Pınarhisar Meslek Yüksekokulu'nda Bilgisayar Programcılığı eğitimime devam ediyorum.
+
+İşletmelerin ve bireylerin ihtiyaçlarına yönelik yenilikçi, sürdürülebilir ve ölçeklenebilir dijital ürünler geliştiriyorum. Web ve mobil uygulamalar, SaaS platformları, sunucu altyapıları, yapay zekâ ve iş süreçlerinin dijitalleştirilmesi üzerine çalışıyorum.
+
+AltF4 Soft bünyesinde Dijitag, DijiAraç, DijiQr, Planliyo ve AdisyonPos projelerini geliştirerek teknolojiyi gerçek ihtiyaçlara çözüm sunan ürünlere dönüştürmeyi hedefliyorum.
+
+<b>Amacım yalnızca yazılım geliştirmek değil, teknolojiyle değer üreten ve sürdürülebilir dijital ürünler oluşturmaktır.</b>
 
 ## Ürün portföyü
 
